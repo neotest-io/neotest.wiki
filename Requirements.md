@@ -1,5 +1,4 @@
-# Requirements
-NeoTest has the following core functions:
+NeoTest implements the following core requirements:
 * supports an easy-to-use scripted programming language which can be used to define automated tests.
 * provides a formal structure for new test definition and formal mechanisms for accelerating test development.
 * ability to execute a variable number of automated tests and return a PASS / FAIL report.
